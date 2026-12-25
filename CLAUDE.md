@@ -72,7 +72,7 @@ only. If `fopost-wp` ever grows an outbound client, revisit this and delete the 
 
 ## Parent Dependency
 
-`fopost/sdk` resolves from Packagist (`"fopost/sdk": "^0.3"`). There is no `repositories` block in
+`fopost/sdk` resolves from Packagist (`"fopost/sdk": "^0.4"`). There is no `repositories` block in
 `composer.json` and none should be added back; the source lives in the sibling `fopost-php` repo.
 
 ## Architecture
