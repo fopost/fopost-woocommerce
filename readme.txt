@@ -4,7 +4,7 @@ Donate link: https://fopost.com
 Tags: woocommerce, social media, auto post, product marketing, scheduling
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 Requires PHP: 8.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -119,6 +119,9 @@ Service terms: [Terms of Service](https://fopost.com/terms-of-service) &middot;
 
 == Changelog ==
 
+= 0.2.1 =
+* Requires the FoPost PHP SDK 0.4, which supports every network FoPost posts to, LinkedIn Pages included.
+
 = 0.2.0 =
 * Requires the FoPost PHP SDK 0.3, picking up the current API contract.
 * Delivery-failure notices appear only on WooCommerce screens instead of every admin page.
@@ -134,6 +137,9 @@ Service terms: [Terms of Service](https://fopost.com/terms-of-service) &middot;
 * Queued delivery through Action Scheduler, an activity log, and admin notices on failure.
 
 == Upgrade Notice ==
+
+= 0.2.1 =
+Moves to the FoPost PHP SDK 0.4.
 
 = 0.2.0 =
 Moves to the FoPost PHP SDK 0.3 and keeps failure notices to WooCommerce screens.
